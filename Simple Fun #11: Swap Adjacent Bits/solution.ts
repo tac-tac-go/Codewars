@@ -1,3 +1,3 @@
 export function swapAdjacentBits(n: number): number {
-  return ((((n & 0xAAAAAAAA) >>> 1) | ((n & 0x55555555) << 1)) >>> 0);
+  return Number.parseInt(n.toString(2).padStart(32, '0').replace(/(\d)(\d)/g, '$2$1'), 2);
 }
